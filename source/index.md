@@ -4,6 +4,16 @@ date: 2025-06-24 10:00
 ---
 
 ## News🎉 
+- <font color="0000dd">\[12/2026\]</font> Our paper "LOTmotion: A Unified Multi-Task Human Motion Modeling via Localized Optimal Transport" has been accepted by AAAI 2027(*CCF A*)！
+- <font color="0000dd">\[08/2026\]</font> We are funded by  NSFC. (*国家自然科学基金*)！
+- <font color="0000dd">\[11/2026\]</font> I was invited to serve as a young editorial board member of the BDMA journal.(*中科院1区*)！
+- <font color="0000dd">\[10/2026\]</font> Our paper ""From Benchmark Accuracy toDiagnostic Boundaries: A Time-AwareReplication of DEST" has been accepted by ISSRE 2027, and won the  Distinguished PaperAward.(*CCF B*)！
+- <font color="0000dd">\[10/2026\]</font> Our paper "Automatic prompt debiasing via contrastive reflection for fairness enhancement in large language models" has been accepted by Artificial Intelligence(*CCF A*)！
+- <font color="0000dd">\[09/2026\]</font> Our paper "M^2Net: Unifying Scale-Specific Structures and Prototype Decomposition for Spatial-Temporal Forecasting" has been accepted by ICDE 2027(*CCF A*)！
+- <font color="0000dd">\[08/2026\]</font> We are funded by  Scientific and Technological Innovation Project of Changbaishan Laboratory, Jilin Province. (*吉林省实验室科技创新项目*)！
+- <font color="0000dd">\[05/2026\]</font> Our paper "LSGSNet: Local-Sensitive and Globally-Stable Networkfor 3D Human Motion Prediction" has been accepted by ACM MM 2026(*CCF A*)！
+- <font color="0000dd">\[05/2026\]</font> Our paper "Towards Accurate Motion Prediction via State Space Representation and Modeling" has been accepted by FAIML 2026, and won the Best Paper Award(通信作者)！
+- <font color="0000dd">\[05/2026\]</font> Our paper "Crash Consistency in an NVM-enabled Hybrid Storage System: Problems, Solutions, and Verification" has been accepted by Journal of Systems Architecture(通信作者, CCF B)！
 - <font color="0000dd">\[05/2026\]</font> Our paper "TAPGuard: A Semantic-Aware Graph Framework for TAP Rule Cascading Threat Detection" has been accepted by IEEE Transactions on Information Forensics and Security(通信作者, *CCF A*)！
 - <font color="0000dd">\[05/2026\]</font> Our paper "Rethinking Time Series Anomaly Detection from a Dynamic Perspective: Temporal–Frequency–Curvature Fusion" has been accepted by SIGKDD 2026 (*CCF A*)！
 - <font color="0000dd">\[04/2026\]</font> Our paper "Distilling the Essence, Discarding the Dross: Improving Fairness in Multimodal Large Language Models via Historical Reflection-Guided Prompt Optimization" has been accepted by ACL 2026 as a Findings Paper(第一作者, *CCF A*)！
