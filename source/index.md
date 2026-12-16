@@ -7,7 +7,7 @@ date: 2025-06-24 10:00
 - <font color="0000dd">\[12/2026\]</font> Our paper "LOTmotion: A Unified Multi-Task Human Motion Modeling via Localized Optimal Transport" has been accepted by AAAI 2027(*CCF A*)！
 - <font color="0000dd">\[12/2026\]</font> We are funded by  NSFC. (*国家自然科学基金*)！
 - <font color="0000dd">\[11/2026\]</font> I was invited to serve as a young editorial board member of the BDMA journal.(*中科院1区*)！
-- <font color="0000dd">\[10/2026\]</font> Our paper ""From Benchmark Accuracy toDiagnostic Boundaries: A Time-AwareReplication of DEST" has been accepted by ISSRE 2027, and won the  Distinguished PaperAward.(*CCF B*)！
+- <font color="0000dd">\[10/2026\]</font> Our paper "From Benchmark Accuracy toDiagnostic Boundaries: A Time-AwareReplication of DEST" has been accepted by ISSRE 2027, and won the  Distinguished PaperAward.(*CCF B*)！
 - <font color="0000dd">\[10/2026\]</font> Our paper "Automatic prompt debiasing via contrastive reflection for fairness enhancement in large language models" has been accepted by Artificial Intelligence(*CCF A*)！
 - <font color="0000dd">\[09/2026\]</font> Our paper "M^2Net: Unifying Scale-Specific Structures and Prototype Decomposition for Spatial-Temporal Forecasting" has been accepted by ICDE 2027(*CCF A*)！
 - <font color="0000dd">\[08/2026\]</font> We are funded by  Scientific and Technological Innovation Project of Changbaishan Laboratory, Jilin Province. (*吉林省实验室科技创新项目*)！
