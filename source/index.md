@@ -11,6 +11,7 @@ date: 2025-06-24 10:00
 - <font color="0000dd">\[10/2026\]</font> Our paper "Automatic prompt debiasing via contrastive reflection for fairness enhancement in large language models" has been accepted by Artificial Intelligence(*CCF A*)！
 - <font color="0000dd">\[09/2026\]</font> Our paper "M^2Net: Unifying Scale-Specific Structures and Prototype Decomposition for Spatial-Temporal Forecasting" has been accepted by ICDE 2027(*CCF A*)！
 - <font color="0000dd">\[08/2026\]</font> We are funded by  Scientific and Technological Innovation Project of Changbaishan Laboratory, Jilin Province. (*吉林省实验室科技创新项目*)！
+- <font color="0000dd">\[07/2026\]</font> Our paper "MACSL: A gradient-based multi-label acyclic causal structure learner" has been accepted by Pattern Recognition(*中科院1区*)！
 - <font color="0000dd">\[07/2026\]</font> Our paper "Multi-state preparation through optimized quantum implicit neural network with application in image representation" has been accepted by Information Sciences(*中科院1区*)！
 - <font color="0000dd">\[05/2026\]</font> Our paper "LSGSNet: Local-Sensitive and Globally-Stable Networkfor 3D Human Motion Prediction" has been accepted by ACM MM 2026(*CCF A*)！
 - <font color="0000dd">\[05/2026\]</font> Our paper "Towards Accurate Motion Prediction via State Space Representation and Modeling" has been accepted by FAIML 2026, and won the Best Paper Award(通信作者)！
